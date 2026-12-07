@@ -5,5 +5,5 @@
 INHERIT: mkdocs.base.yml
 
 # Le plugin i18n fait respecter le chemin de site_url au serveur de développement :
-# sans cette ligne, le site local vivrait sous /paypal-doc/ comme en production.
+# sans cette ligne, le site local vivrait sous /paypal-module-guide/ comme en production.
 site_url: http://127.0.0.1:8000/

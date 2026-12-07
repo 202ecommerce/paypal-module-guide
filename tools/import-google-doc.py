@@ -344,7 +344,7 @@ ACCUEIL = {
     "sommaire": "Sommaire",
     "pdf_titre": "Version PDF",
     "pdf_texte": "Une version imprimable de cette documentation est disponible ici :"
-                 " [Télécharger le PDF](https://202ecommerce.github.io/paypal-doc/pdf/documentation-paypal.pdf)",
+                 " [Télécharger le PDF](https://202ecommerce.github.io/paypal-module-guide/pdf/documentation-paypal.pdf)",
     "pages": [
       ("Général", "general"), ("Installation du module PayPal Officiel", "installation"),
       ("Naviguer dans votre page de configuration", "navigation"),
@@ -364,7 +364,7 @@ ACCUEIL = {
     "sommaire": "Table of contents",
     "pdf_titre": "PDF version",
     "pdf_texte": "A printable version of this documentation is available here:"
-                 " [Download the PDF](https://202ecommerce.github.io/paypal-doc/en/pdf/documentation-paypal.pdf)",
+                 " [Download the PDF](https://202ecommerce.github.io/paypal-module-guide/en/pdf/documentation-paypal.pdf)",
     "pages": [
       ("General", "general"), ("Installing the Official PayPal module", "installation"),
       ("Navigating your configuration page", "navigation"),
